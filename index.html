@@ -9,8 +9,37 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>HeartQuest — Breakup RPG</h1>
-  <p>If you see this, the app shell loaded. Open in Safari → Share → Add to Home Screen.</p>
+  <header><h1>💖 HeartQuest RPG</h1><p>Breakup recovery as an adventure.</p></header>
+  <main>
+    <section id="status">
+      <p>Level: <span id="levelNum">1</span> | XP: <span id="xpNum">0</span>/<span id="xpCap">100</span></p>
+      <p>Streak: <span id="streakDays">0</span> days clean</p>
+      <div>Inner Light: <span id="ilNum">0</span>/100</div>
+    </section>
+    <section id="quests">
+      <h2>Today's Quests</h2>
+      <div id="questList"></div>
+      <button id="rerollQuests">🎲 Reroll Quests</button>
+      <button id="declareClean">✨ Declare Clean</button>
+      <button id="markSlip">😞 Mark Slip</button>
+    </section>
+    <section id="tools">
+      <h2>Tools</h2>
+      <button id="urgeBtn">⏱️ Urge Shield</button>
+      <button id="reframeBtn">🔄 Reframe</button>
+      <button id="affirmBtn">🃏 Affirmation</button>
+      <button id="journalBtn">✍️ Journal</button>
+    </section>
+    <section id="log">
+      <h2>Activity Log</h2>
+      <ul id="logList"></ul>
+    </section>
+  </main>
+  <script>
+    if('serviceWorker' in navigator){
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
