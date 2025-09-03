@@ -1,0 +1,1 @@
+console.log('HeartQuest RPG loaded');

@@ -1,0 +1,8 @@
+{
+  "name": "HeartQuest \u2014 Breakup RPG",
+  "short_name": "HeartQuest",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e0f14",
+  "theme_color": "#0e0f14"
+}
